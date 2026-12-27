@@ -39,7 +39,7 @@ React Frontend (Vite + Auth + Recharts)
    |-- 4. Draft Reply (Invoke) ---------------------------------------> Edge Function: draft-reply
                                                                               |
                                                                               |-- 3. Analyze / Draft --> Google Gemini AI (gemini-3-flash-preview)
-                                                                              
+   ```
 ### Tech Stack
 * **Frontend:** React, Vite, Tailwind CSS, Lucide Icons, Recharts
 * **Backend & Database:** Supabase (PostgreSQL, Auth, Realtime, Edge Functions, Database Webhooks)
