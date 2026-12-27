@@ -10,11 +10,11 @@
 
 | Landing Page | Recruiter Command Dashboard |
 | :---: | :---: |
-| ![EvalPulse Landing Page](screenshots/evalpulse-landing.png) | ![Recruiter Dashboard](screenshots/evalpulse-recruiter.png) |
+| ![EvalPulse Landing Page](screenshots/evalpulse-landing.png.png) | ![Recruiter Dashboard](screenshots/evalpulse-recruiter.png.png) |
 
 | Candidate Coding Sandbox (Monaco IDE) | Side-by-Side Cohort Skill Radar |
 | :---: | :---: |
-| ![Candidate Editor](screenshots/evalpulse-editor.png) | ![Cohort Skill Radar](screenshots/evalpulse-radar.png) |
+| ![Candidate Editor](screenshots/evalpulse-editor.png.png) | ![Cohort Skill Radar](screenshots/evalpulse-radar.png.png) |
 
 ### Core Capabilities
 * **Multi-Tenant Organization Isolation:** Enforced at the PostgreSQL database layer via Row-Level Security (RLS) with strict role separation (`ADMIN`, `RECRUITER`, `CANDIDATE`) across organizations, assessments, and submissions.
