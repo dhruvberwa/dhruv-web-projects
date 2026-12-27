@@ -10,11 +10,11 @@ A full-stack, real-time AI-powered customer support moderation dashboard built w
 
 | Landing Page | User Live Feed |
 | :---: | :---: |
-| ![SMD Landing Page](screenshots/smd-landing.png) | ![SMD User Feed](screenshots/smd-user-feed.png) |
+| ![SMD Landing Page](screenshots/smd-landing.png.png) | ![SMD User Feed](screenshots/smd-user-feed.png.png) |
 
 | Admin Analytics & Moderation Dashboard |
 | :---: |
-| ![SMD Admin Dashboard](screenshots/smd-admin-dashboard.png) |
+| ![SMD Admin Dashboard](screenshots/smd-admin-dashboard.png.png) |
 
 ### Key Features
 * **Real-Time Live Feed:** Powered by Supabase PostgreSQL Realtime subscriptions—new messages, AI sentiment classifications, support replies, and moderation status updates appear across connected clients instantaneously without page reloads.
