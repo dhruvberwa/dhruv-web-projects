@@ -10,7 +10,7 @@ A full-stack, real-time AI-powered customer support moderation dashboard built w
 
 | Landing Page | User Live Feed |
 | :---: | :---: |
-| ![SMD Landing Page](screenshots/smd-landing.png.png) | ![SMD User Feed](screenshots/smd-user-feed.png.png) |
+| ![SMD Landing Page](screenshots/smd-landing.png.jpeg) | ![SMD User Feed](screenshots/smd-user-feed.png.png) |
 
 | Admin Analytics & Moderation Dashboard |
 | :---: |
